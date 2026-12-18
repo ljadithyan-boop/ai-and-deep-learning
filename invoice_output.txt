@@ -1,0 +1,6 @@
+INVOICE
+
+Invoice No: INV-2026-001
+Customer: Adithyan LJ
+Item: Laptop Bag Qty: 2
+Price:1500 Total: 3000
